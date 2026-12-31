@@ -1,6 +1,6 @@
 # Processing 900 GiB of mortgage data in R and DuckDB: a note on memory and time
 
-*31 December 2026*
+**Zhi Guo**, 31 December 2026
 
 ## Summary
 
